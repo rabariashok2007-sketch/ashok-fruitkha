@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="lemonBody" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#fff48f"/>
+      <stop offset="45%" stop-color="#ffd60a"/>
+      <stop offset="85%" stop-color="#f2b705"/>
+      <stop offset="100%" stop-color="#d49600"/>
+    </radialGradient>
+    <radialGradient id="lemonBack" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffe766"/>
+      <stop offset="60%" stop-color="#f5c000"/>
+      <stop offset="100%" stop-color="#c98d00"/>
+    </radialGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#74c64b"/>
+      <stop offset="55%" stop-color="#3f8f29"/>
+      <stop offset="100%" stop-color="#276317"/>
+    </linearGradient>
+    <radialGradient id="slicePulp" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff6a8"/>
+      <stop offset="70%" stop-color="#ffe033"/>
+      <stop offset="100%" stop-color="#f4b800"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="600" fill="#ffffff"/>
+
+  <!-- Soft ground shadow -->
+  <ellipse cx="305" cy="445" rx="185" ry="30" fill="#000000" opacity="0.09"/>
+
+  <!-- Back Leaves -->
+  <g transform="translate(365,205) rotate(22)">
+    <path d="M0,0 C45,-55 120,-50 145,-5 C110,45 45,45 0,0 Z" fill="url(#leafGrad)"/>
+    <path d="M4,0 L132,-4" stroke="#9be564" stroke-width="2.5" opacity="0.7" fill="none"/>
+  </g>
+  <g transform="translate(185,245) rotate(-32)">
+    <path d="M0,0 C-42,-48 -110,-42 -130,0 C-95,42 -35,40 0,0 Z" fill="url(#leafGrad)"/>
+    <path d="M-4,0 L-115,0" stroke="#9be564" stroke-width="2.5" opacity="0.7" fill="none"/>
+  </g>
+
+  <!-- Back Whole Lemon -->
+  <g transform="translate(230,275) rotate(-18)" filter="url(#softShadow)">
+    <path d="M-112,0 C-102,-62 -52,-92 0,-92 C52,-92 102,-62 112,0 C118,5 124,10 112,18 C98,68 48,92 0,92 C-48,92 -98,68 -112,18 C-124,10 -118,5 -112,0 Z" fill="url(#lemonBack)"/>
+    <ellipse cx="-25" cy="-35" rx="45" ry="18" fill="#ffffff" opacity="0.28" transform="rotate(-12 -25 -35)"/>
+  </g>
+
+  <!-- Right Whole Lemon -->
+  <g transform="translate(385,335) rotate(14)" filter="url(#softShadow)">
+    <path d="M-102,0 C-94,-55 -46,-82 0,-82 C46,-82 94,-55 102,0 C112,4 112,14 102,18 C90,62 44,82 0,82 C-44,82 -90,62 -102,18 C-112,14 -112,4 -102,0 Z" fill="url(#lemonBody)"/>
+    <ellipse cx="-22" cy="-30" rx="38" ry="14" fill="#ffffff" opacity="0.32" transform="rotate(-10 -22 -30)"/>
+  </g>
+
+  <!-- Front Halved Lemon -->
+  <g transform="translate(285,365)" filter="url(#softShadow)">
+    <!-- Outer peel -->
+    <circle cx="0" cy="0" r="96" fill="#f2b705"/>
+    <!-- Pith -->
+    <circle cx="0" cy="0" r="85" fill="#fffdf2"/>
+    <!-- Pulp circle -->
+    <circle cx="0" cy="0" r="76" fill="url(#slicePulp)"/>
+    <!-- Segments -->
+    <g stroke="#fffdf2" stroke-width="5" stroke-linecap="round">
+      <line x1="0" y1="-74" x2="0" y2="74"/>
+      <line x1="-74" y1="0" x2="74" y2="0"/>
+      <line x1="-52" y1="-52" x2="52" y2="52"/>
+      <line x1="52" y1="-52" x2="-52" y2="52"/>
+    </g>
+    <circle cx="0" cy="0" r="9" fill="#fffdf2"/>
+  </g>
+
+  <!-- Front Accent Leaf -->
+  <g transform="translate(175,380) rotate(24)">
+    <path d="M0,0 C24,-34 78,-34 105,0 C74,34 26,34 0,0 Z" fill="url(#leafGrad)"/>
+    <path d="M6,0 L94,0" stroke="#a6eb75" stroke-width="2" opacity="0.7" fill="none"/>
+  </g>
+</svg>

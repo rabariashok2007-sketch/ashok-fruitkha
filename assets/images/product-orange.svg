@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="oraSkin" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#ffc14d"/>
+      <stop offset="48%" stop-color="#f78114"/>
+      <stop offset="90%" stop-color="#d65500"/>
+      <stop offset="100%" stop-color="#b53f00"/>
+    </radialGradient>
+    <radialGradient id="oraPulp" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffbe42"/>
+      <stop offset="75%" stop-color="#f78412"/>
+      <stop offset="100%" stop-color="#e36404"/>
+    </radialGradient>
+    <linearGradient id="oraLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#69c242"/>
+      <stop offset="100%" stop-color="#286e18"/>
+    </linearGradient>
+    <filter id="osh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="#ffffff"/>
+  <ellipse cx="300" cy="456" rx="170" ry="26" fill="#000" opacity="0.09"/>
+  <!-- Leaf -->
+  <g transform="translate(245,170) rotate(-25)">
+    <path d="M0,0 C30,-48 102,-46 128,0 C92,44 32,44 0,0 Z" fill="url(#oraLeaf)"/>
+    <path d="M5,0 L114,0" stroke="#9be36b" stroke-width="2.5" opacity="0.7" fill="none"/>
+  </g>
+  <!-- Whole Orange -->
+  <circle cx="245" cy="310" r="134" fill="url(#oraSkin)" filter="url(#osh)"/>
+  <ellipse cx="195" cy="240" rx="34" ry="20" fill="#ffffff" opacity="0.25" transform="rotate(-25 195 240)"/>
+  <!-- Half Orange -->
+  <g transform="translate(385,355)" filter="url(#osh)">
+    <circle cx="0" cy="0" r="102" fill="#e86a07"/>
+    <circle cx="0" cy="0" r="91" fill="#fff7e2"/>
+    <circle cx="0" cy="0" r="82" fill="url(#oraPulp)"/>
+    <g stroke="#fff7e2" stroke-width="5" stroke-linecap="round">
+      <line x1="0" y1="-80" x2="0" y2="80"/>
+      <line x1="-80" y1="0" x2="80" y2="0"/>
+      <line x1="-57" y1="-57" x2="57" y2="57"/>
+      <line x1="57" y1="-57" x2="-57" y2="57"/>
+    </g>
+    <circle cx="0" cy="0" r="10" fill="#fff7e2"/>
+  </g>
+</svg>

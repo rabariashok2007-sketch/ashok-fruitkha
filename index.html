@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fruitkha — Fresh Fruits Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Animated Preloader -->
+  <div id="preloader" class="preloader">
+    <div class="loader-ring"></div>
+    <div class="preloader-brand">Fruitkha</div>
+  </div>
+
+  <!-- Header -->
+  <header id="site-header" class="site-header" data-home="true">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Fruitkha Home">
+        <svg class="brand-logo-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="8" y="34" width="48" height="22" rx="2"/>
+          <line x1="8" y1="44" x2="56" y2="44"/>
+          <line x1="20" y1="34" x2="20" y2="56"/>
+          <line x1="44" y1="34" x2="44" y2="56"/>
+          <circle cx="22" cy="24" r="7"/>
+          <circle cx="38" cy="22" r="8"/>
+          <circle cx="48" cy="27" r="6"/>
+          <path d="M22 17c0-4 3-7 7-7"/>
+          <path d="M38 14c1-4 4-6 8-6"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Fruitkha</span>
+          <span class="brand-tagline">Fresh Fruits Online</span>
+        </div>
+      </a>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="nav-has-dropdown">
+            <a href="javascript:void(0)" onclick="this.parentElement.classList.toggle('open')">Pages</a>
+            <div class="nav-dropdown">
+              <a href="about.html">About Us</a>
+              <a href="contact.html">Contact Us</a>
+            </div>
+          </li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="shop.html">Shop</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="header-icon-btn" onclick="openCartDrawer()" aria-label="Open shopping cart">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2zM7.17 14.75l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 4H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7.42c-.14 0-.25-.11-.25-.25z"/>
+          </svg>
+          <span class="cart-badge" style="display:none;">0</span>
+        </button>
+
+        <button type="button" class="header-icon-btn" onclick="openSearchOverlay()" aria-label="Search fruits">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+
+        <button type="button" class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-bg" style="background-image: url('assets/images/hero-bg.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">Fresh &amp; Organic</p>
+      <h1 class="hero-title">Delicious Seasonal Fruits</h1>
+      <div class="hero-btns">
+        <a href="shop.html" class="btn-pill btn-orange">Fruit Collection</a>
+        <a href="contact.html" class="btn-pill btn-outline-orange">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Bar -->
+  <section class="features-section">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-box reveal">
+          <div class="feature-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+            </svg>
+          </div>
+          <div class="feature-info">
+            <h3>Free Shipping</h3>
+            <p>When order over $75</p>
+          </div>
+        </div>
+
+        <div class="feature-box reveal" style="transition-delay: 100ms;">
+          <div class="feature-icon-wrap">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+            </svg>
+          </div>
+          <div class="feature-info">
+            <h3>24/7 Support</h3>
+            <p>Get support all day</p>
+          </div>
+        </div>
+
+        <div class="feature-box reveal" style="transition-delay: 200ms;">
+          <div class="feature-icon-wrap">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="23 4 23 10 17 10"/>
+              <polyline points="1 20 1 14 7 14"/>
+              <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/>
+            </svg>
+          </div>
+          <div class="feature-info">
+            <h3>Refund</h3>
+            <p>Get refund within 3 days!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Products -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2><span class="orange-text">Our</span> Products</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquid, fuga quas itaque eveniet beatae optio.</p>
+      </div>
+      <div id="home-products-grid" class="products-grid"></div>
+    </div>
+  </section>
+
+  <!-- Deal of the Month -->
+  <section class="deal-section">
+    <div class="container">
+      <div class="deal-grid">
+        <div class="deal-media reveal reveal-left">
+          <div class="deal-discount-badge">
+            <strong>30%</strong>
+            <span>off per kg</span>
+          </div>
+          <img src="assets/images/deal-strawberry.jpg" alt="Hikan Strawberry Deal of the Month">
+        </div>
+
+        <div class="deal-content reveal reveal-right">
+          <h2><span class="orange-text">Deal</span> of the month</h2>
+          <div class="deal-product-name">Hikan Strawberry</div>
+          <p class="deal-desc">
+            Quisquam minus maiores repudiandae nobis, minima saepe id, fugit ullam similique! Beatae, minima quisquam molestias facere ea. Perspiciatis unde omnis iste natus error sit voluptatem accusant
+          </p>
+
+          <div id="deal-countdown" class="countdown-row">
+            <div class="countdown-box">
+              <span id="cd-days" class="countdown-num">14</span>
+              <span class="countdown-label">Days</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-hours" class="countdown-num">11</span>
+              <span class="countdown-label">Hours</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-mins" class="countdown-num">38</span>
+              <span class="countdown-label">Mins</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-secs" class="countdown-num">45</span>
+              <span class="countdown-label">Secs</span>
+            </div>
+          </div>
+
+          <button type="button" class="btn-pill btn-orange" onclick="addToCart('hikan-strawberry')">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2zM7.17 14.75l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 4H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7.42c-.14 0-.25-.11-.25-.25z"/>
+            </svg>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Testimonials -->
+  <section class="testimonial-section">
+    <div class="container">
+      <div id="testimonial-box" class="testimonial-card reveal"></div>
+    </div>
+  </section>
+
+  <!-- Sale Banner -->
+  <section class="sale-banner" style="background-image: url('assets/images/sale-banner.jpg');">
+    <div class="container">
+      <div class="sale-banner-content reveal">
+        <h2>December sale is on!<br>with big <span class="orange-text">Discount...</span></h2>
+        <div class="sale-banner-offer">
+          <span class="sale-upto">Sale!<br>Upto</span>
+          <span class="sale-percent">50%</span>
+          <span class="sale-off">off</span>
+        </div>
+        <a href="shop.html" class="btn-pill btn-orange">Shop Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our News -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2><span class="orange-text">Our</span> News</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquid, fuga quas itaque eveniet beatae optio.</p>
+      </div>
+      <div id="home-news-grid" class="news-grid"></div>
+      <div class="news-cta-center reveal">
+        <a href="news.html" class="btn-pill btn-orange">More News</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partner Brand Logos Strip -->
+  <section class="brands-section" aria-label="Partner Brands">
+    <div class="brands-marquee">
+      <div class="brands-track">
+        <div class="brand-badge">
+          <span class="brand-badge-sub">Letterpress</span>
+          <span class="brand-badge-main">YOUR LOGO</span>
+          <span class="brand-badge-sub" style="margin-top:3px;">PSD Mockup</span>
+        </div>
+        <div class="brand-badge">
+          <div class="brand-badge-seal">
+            <span class="brand-badge-sub" style="display:block;">• Silver •</span>
+            <strong style="font-family:'Poppins',sans-serif;font-size:1.15rem;color:#222;">HOT FOIL</strong>
+            <span class="brand-badge-sub" style="display:block;letter-spacing:1px;">Logo Mockup</span>
+          </div>
+        </div>
+        <div class="brand-badge">
+          <span class="brand-badge-sub">★ Presents ★</span>
+          <span style="font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:800;font-style:italic;color:#2b2b2b;">Get lucky</span>
+          <span class="brand-badge-sub">Since 2013</span>
+        </div>
+        <div class="brand-badge">
+          <span class="brand-badge-sub">The Original Brand</span>
+          <span style="font-family:'Poppins',sans-serif;font-size:1.6rem;font-weight:800;color:#222;letter-spacing:1px;">BLUELINE</span>
+          <span class="brand-badge-sub">— Since 1988 —</span>
+        </div>
+        <!-- Duplicate set for seamless infinite marquee -->
+        <div class="brand-badge">
+          <span class="brand-badge-sub">Letterpress</span>
+          <span class="brand-badge-main">YOUR LOGO</span>
+          <span class="brand-badge-sub" style="margin-top:3px;">PSD Mockup</span>
+        </div>
+        <div class="brand-badge">
+          <div class="brand-badge-seal">
+            <span class="brand-badge-sub" style="display:block;">• Silver •</span>
+            <strong style="font-family:'Poppins',sans-serif;font-size:1.15rem;color:#222;">HOT FOIL</strong>
+            <span class="brand-badge-sub" style="display:block;letter-spacing:1px;">Logo Mockup</span>
+          </div>
+        </div>
+        <div class="brand-badge">
+          <span class="brand-badge-sub">★ Presents ★</span>
+          <span style="font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:800;font-style:italic;color:#2b2b2b;">Get lucky</span>
+          <span class="brand-badge-sub">Since 2013</span>
+        </div>
+        <div class="brand-badge">
+          <span class="brand-badge-sub">The Original Brand</span>
+          <span style="font-family:'Poppins',sans-serif;font-size:1.6rem;font-weight:800;color:#222;letter-spacing:1px;">BLUELINE</span>
+          <span class="brand-badge-sub">— Since 1988 —</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>About us</h3>
+          <p>Ut enim ad minim veniam perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Get in Touch</h3>
+          <p>34/8, East Hukupara, Gifirtok, Sadan.</p>
+          <p>support@fruitkha.com</p>
+          <p>+00 111 222 3333</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Subscribe</h3>
+          <p>Subscribe to our mailing list to get the latest updates.</p>
+          <form class="subscribe-form" onsubmit="handleNewsletterSubmit(event)">
+            <input type="email" placeholder="Email" required>
+            <button type="submit" aria-label="Subscribe">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <div class="footer-copyright">
+          <p>Copyrights &copy; 2026 - <strong>Fruitkha</strong>, All Rights Reserved.</p>
+          <p style="font-size:0.82rem;margin-top:3px;">Fresh Organic Fruits Online</p>
+        </div>
+        <div class="footer-socials">
+          <a href="javascript:void(0)" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+          </a>
+          <a href="javascript:void(0)" aria-label="Twitter">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/></svg>
+          </a>
+          <a href="javascript:void(0)" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+          </a>
+          <a href="javascript:void(0)" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="appleGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#d4f579"/>
+      <stop offset="45%" stop-color="#80c928"/>
+      <stop offset="85%" stop-color="#4e9414"/>
+      <stop offset="100%" stop-color="#35690b"/>
+    </radialGradient>
+    <linearGradient id="appleLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ac23d"/>
+      <stop offset="100%" stop-color="#2c6b12"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="#ffffff"/>
+  <ellipse cx="300" cy="468" rx="145" ry="26" fill="#000" opacity="0.09"/>
+  <!-- Stem -->
+  <path d="M298,175 C295,130 315,100 335,90" stroke="#6c4623" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <!-- Leaf -->
+  <g transform="translate(306,155) rotate(-18)">
+    <path d="M0,0 C30,-48 96,-48 122,-4 C90,42 32,42 0,0 Z" fill="url(#appleLeaf)"/>
+    <path d="M6,0 L108,-4" stroke="#a3e86f" stroke-width="2.5" opacity="0.7" fill="none"/>
+  </g>
+  <!-- Apple Body -->
+  <path d="M300,190 C250,152 155,172 145,280 C135,382 205,468 272,462 C288,460 296,452 300,452 C304,452 312,460 328,462 C395,468 465,382 455,280 C445,172 350,152 300,190 Z" fill="url(#appleGrad)" filter="url(#sh)"/>
+  <!-- Dimple & Highlight -->
+  <path d="M262,188 C282,202 318,202 338,188" stroke="#3c730e" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.45"/>
+  <ellipse cx="222" cy="255" rx="34" ry="58" fill="#ffffff" opacity="0.28" transform="rotate(-18 222 255)"/>
+  <circle cx="242" cy="215" r="10" fill="#ffffff" opacity="0.42"/>
+</svg>
